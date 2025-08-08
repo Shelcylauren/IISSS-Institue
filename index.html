@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ISSS - Institut Supérieur de Sciences de la Santé</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header avec Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <i class="fas fa-heartbeat"></i>
+                    <span>ISSS</span>
+                </div>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link" data-route="home">
+                            <i class="fas fa-home"></i> Accueil
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#about" class="nav-link dropdown-toggle" data-route="about">
+                            <i class="fas fa-info-circle"></i> À Propos <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#about/history" data-route="about/history">Notre Histoire</a></li>
+                            <li><a href="#about/mission" data-route="about/mission">Mission & Vision</a></li>
+                            <li><a href="#about/leadership" data-route="about/leadership">Direction</a></li>
+                            <li><a href="#about/accreditation" data-route="about/accreditation">Accréditations</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#programs" class="nav-link dropdown-toggle" data-route="programs">
+                            <i class="fas fa-graduation-cap"></i> Formations <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#programs/nursing" data-route="programs/nursing">Sciences Infirmières</a></li>
+                            <li><a href="#programs/medicine" data-route="programs/medicine">Médecine</a></li>
+                            <li><a href="#programs/pharmacy" data-route="programs/pharmacy">Pharmacie</a></li>
+                            <li><a href="#programs/physiotherapy" data-route="programs/physiotherapy">Kinésithérapie</a></li>
+                            <li><a href="#programs/public-health" data-route="programs/public-health">Santé Publique</a></li>
+                            <li><a href="#programs/laboratory" data-route="programs/laboratory">Analyses Médicales</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a href="#admissions" class="nav-link dropdown-toggle" data-route="admissions">
+                            <i class="fas fa-user-plus"></i> Admissions <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#admissions/undergraduate" data-route="admissions/undergraduate">Licence</a></li>
+                            <li><a href="#admissions/graduate" data-route="admissions/graduate">Master</a></li>
+                            <li><a href="#admissions/doctoral" data-route="admissions/doctoral">Doctorat</a></li>
+                            <li><a href="#admissions/international" data-route="admissions/international">Étudiants Internationaux</a></li>
+                            <li><a href="#admissions/scholarships" data-route="admissions/scholarships">Bourses</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#faculty" class="nav-link" data-route="faculty">
+                            <i class="fas fa-chalkboard-teacher"></i> Corps Enseignant
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#research" class="nav-link" data-route="research">
+                            <i class="fas fa-microscope"></i> Recherche
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#student-life" class="nav-link" data-route="student-life">
+                            <i class="fas fa-users"></i> Vie Étudiante
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#announcements" class="nav-link" data-route="announcements">
+                            <i class="fas fa-bullhorn"></i> Actualités
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link" data-route="contact">
+                            <i class="fas fa-envelope"></i> Contact
+                        </a>
+                    </li>
+                </ul>
+                
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenu Principal -->
+    <main id="main-content" class="main-content">
+        <!-- Le contenu sera injecté ici par JavaScript -->
+    </main>
+
+    <!-- Sidebar Blog -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-widget">
+            <h3>Articles Récents</h3>
+            <div class="recent-posts" id="recent-posts">
+                <!-- Articles récents générés par JS -->
+            </div>
+        </div>
+        
+        <div class="sidebar-widget">
+            <h3>Catégories</h3>
+            <ul class="categories">
+                <li><a href="#" data-category="formation">Formations</a></li>
+                <li><a href="#" data-category="recherche">Recherche</a></li>
+                <li><a href="#" data-category="vie-etudiante">Vie Étudiante</a></li>
+                <li><a href="#" data-category="actualites">Actualités</a></li>
+                <li><a href="#" data-category="evenements">Événements</a></li>
+            </ul>
+        </div>
+        
+        <div class="sidebar-widget">
+            <h3>Liens Utiles</h3>
+            <ul class="useful-links">
+                <li><a href="#" data-route="student-portal">Portail Étudiant</a></li>
+                <li><a href="#" data-route="library">Bibliothèque</a></li>
+                <li><a href="#" data-route="calendar">Calendrier</a></li>
+                <li><a href="#" data-route="careers">Carrières</a></li>
+            </ul>
+        </div>
+    </aside>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-brand">
+                    <i class="fas fa-heartbeat"></i>
+                    <span>ISSS</span>
+                </div>
+                <p>Institut Supérieur de Sciences de la Santé - Former les professionnels de santé de demain avec excellence et innovation.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Formations</h3>
+                <ul>
+                    <li><a href="#programs/nursing" data-route="programs/nursing">Sciences Infirmières</a></li>
+                    <li><a href="#programs/medicine" data-route="programs/medicine">Médecine</a></li>
+                    <li><a href="#programs/pharmacy" data-route="programs/pharmacy">Pharmacie</a></li>
+                    <li><a href="#programs/physiotherapy" data-route="programs/physiotherapy">Kinésithérapie</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#" data-route="library">Bibliothèque</a></li>
+                    <li><a href="#" data-route="student-portal">Portail Étudiant</a></li>
+                    <li><a href="#" data-route="careers">Services Carrières</a></li>
+                    <li><a href="#" data-route="health-center">Centre de Santé</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <div class="contact-info">
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Avenue de la Santé, 75001 Paris</p>
+                    <p><i class="fas fa-phone"></i> +33 1 23 45 67 89</p>
+                    <p><i class="fas fa-envelope"></i> contact@isss.edu</p>
+                    <p><i class="fas fa-clock"></i> Lun-Ven: 8h00-18h00</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 Institut Supérieur de Sciences de la Santé. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
